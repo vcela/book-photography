@@ -90,6 +90,7 @@
       },
       {
         "@type": "WebSite",
+        "@id": "https://photographyofgreatmoments.com/#website",
         "name": "Photography of Great Moments",
         "url": "https://photographyofgreatmoments.com/",
         "creator": { "@type": "Person", "name": "Ondrej Andy Huk", "url": "https://czechthis.com" }
@@ -110,8 +111,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="image" href="assets/book-cover.webp" fetchpriority="high" />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" />
+  <link rel="preload" as="image" href="assets/book-cover.webp" imagesrcset="assets/responsive/book-cover-640.webp 640w, assets/book-cover.webp 864w" imagesizes="(max-width: 1000px) 92vw, 38vw" fetchpriority="high" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" /></noscript>
 
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%230a0a0a'/><text x='32' y='44' text-anchor='middle' font-family='Arial Black' font-weight='900' font-size='40' fill='%23ff4d1a'>C</text></svg>" />
@@ -188,7 +191,7 @@
           </h1>
 
           <div class="hero-book" aria-hidden="false">
-            <img src="assets/book-cover.webp" alt="Front cover of Photography of Great Moments by Clara Stone, showing a portrait of an elderly Middle Eastern woman with striking blue eyes wearing a patterned headscarf." width="864" height="1248" fetchpriority="high" decoding="async" />
+            <img src="assets/book-cover.webp" srcset="assets/responsive/book-cover-640.webp 640w, assets/book-cover.webp 864w" sizes="(max-width: 1000px) 92vw, 38vw" alt="Front cover of Photography of Great Moments by Clara Stone, showing a portrait of an elderly Middle Eastern woman with striking blue eyes wearing a patterned headscarf." width="864" height="1248" fetchpriority="high" decoding="async" />
           </div>
 
           <p class="hero-lede fade" data-reveal style="--d:.6s">
@@ -234,7 +237,7 @@
 
         <div class="author-grid">
           <figure class="author-photo clip-rise" data-reveal>
-            <img src="assets/author.webp" alt="Portrait of Clara Stone — a woman in her early sixties with short dark hair and a quiet, level gaze." width="400" height="532" loading="lazy" decoding="async" />
+            <img src="assets/author.webp" srcset="assets/responsive/author-320.webp 320w, assets/author.webp 400w" sizes="(max-width: 980px) 92vw, 28vw" alt="Portrait of Clara Stone — a woman in her early sixties with short dark hair and a quiet, level gaze." width="400" height="532" loading="lazy" decoding="async" />
             <figcaption class="ribbon">Clara Stone — Amman, 2024</figcaption>
           </figure>
 
@@ -530,39 +533,39 @@
 
         <div class="gallery-grid">
           <figure class="gallery-item g1 scale-in" data-reveal>
-            <img src="assets/photography-book-6.webp" alt="Black and white close-up portrait of a young woman with freckles and arresting pale eyes." width="912" height="1181" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-6.webp" srcset="assets/responsive/photography-book-6-640.webp 640w, assets/photography-book-6.webp 912w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white close-up portrait of a young woman with freckles and arresting pale eyes." width="912" height="1181" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 04 · Noor, 24. Madaba, 2021.</figcaption>
           </figure>
           <figure class="gallery-item g2 is-color scale-in" data-reveal style="--d:.08s">
-            <img src="assets/photography-book-5.webp" alt="Portrait of a woman with braided hair holding a cup of tea, smiling softly." width="896" height="1174" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-5.webp" srcset="assets/responsive/photography-book-5-640.webp 640w, assets/photography-book-5.webp 896w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Portrait of a woman with braided hair holding a cup of tea, smiling softly." width="896" height="1174" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 34 · Aïcha, 26. Tunis, 2024.</figcaption>
           </figure>
           <figure class="gallery-item g3 scale-in" data-reveal style="--d:.16s">
-            <img src="assets/photography-book-9.webp" alt="Black and white portrait of a young woman painting at an easel in her studio." width="896" height="1176" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-9.webp" srcset="assets/responsive/photography-book-9-640.webp 640w, assets/photography-book-9.webp 896w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white portrait of a young woman painting at an easel in her studio." width="896" height="1176" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 19 · Amal, 28. Cairo, 2023.</figcaption>
           </figure>
           <figure class="gallery-item g4 scale-in" data-reveal style="--d:.24s">
-            <img src="assets/photography-book-4.webp" alt="Black and white silhouetted figure photographing through a window framed by curtains." width="912" height="1181" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-4.webp" srcset="assets/responsive/photography-book-4-640.webp 640w, assets/photography-book-4.webp 912w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white silhouetted figure photographing through a window framed by curtains." width="912" height="1181" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 27 · the photographer, Amman, 2022.</figcaption>
           </figure>
           <figure class="gallery-item g5 scale-in" data-reveal style="--d:.32s">
-            <img src="assets/photography-book-1-color.webp" alt="Portrait of a woman laughing openly, head tilted back." width="896" height="1171" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-1-color.webp" srcset="assets/responsive/photography-book-1-color-640.webp 640w, assets/photography-book-1-color.webp 896w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Portrait of a woman laughing openly, head tilted back." width="896" height="1171" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 11 · Selma, 31. Beirut, 2022.</figcaption>
           </figure>
           <figure class="gallery-item g6 scale-in" data-reveal style="--d:.4s">
-            <img src="assets/photography-book-2.webp" alt="Black and white profile portrait of an older woman with tattooed arms holding an old film camera." width="895" height="1200" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-2.webp" srcset="assets/responsive/photography-book-2-640.webp 640w, assets/photography-book-2.webp 895w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white profile portrait of an older woman with tattooed arms holding an old film camera." width="895" height="1200" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 41 · Hala, 78. Baalbek, 2022.</figcaption>
           </figure>
           <figure class="gallery-item g7 scale-in" data-reveal style="--d:.48s">
-            <img src="assets/photography-book-3.webp" alt="Black and white portrait of a young woman reading a book in low light." width="912" height="1169" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-3.webp" srcset="assets/responsive/photography-book-3-640.webp 640w, assets/photography-book-3.webp 912w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white portrait of a young woman reading a book in low light." width="912" height="1169" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 47 · Layla, 19. Isfahan, 2024.</figcaption>
           </figure>
           <figure class="gallery-item g8 scale-in" data-reveal style="--d:.56s">
-            <img src="assets/photography-book-7.webp" alt="Black and white portrait of a young woman wearing a wide-brimmed hat among a busy street." width="896" height="1165" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-7.webp" srcset="assets/responsive/photography-book-7-640.webp 640w, assets/photography-book-7.webp 896w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white portrait of a young woman wearing a wide-brimmed hat among a busy street." width="896" height="1165" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 55 · Yara, 22. Erbil, 2023.</figcaption>
           </figure>
           <figure class="gallery-item g9 scale-in" data-reveal style="--d:.64s">
-            <img src="assets/photography-book-8.webp" alt="Black and white portrait of a woman seen from behind, looking out across a city skyline." width="896" height="1176" loading="lazy" decoding="async" />
+            <img src="assets/photography-book-8.webp" srcset="assets/responsive/photography-book-8-640.webp 640w, assets/photography-book-8.webp 896w" sizes="(max-width: 880px) 76vw, (max-width: 1280px) 31vw, 24vw" alt="Black and white portrait of a woman seen from behind, looking out across a city skyline." width="896" height="1176" loading="lazy" decoding="async" />
             <figcaption class="cap">Plate 62 · Reema, 35. Tehran, 2025.</figcaption>
           </figure>
 
