@@ -1,0 +1,41 @@
+# Photography of Great Moments
+
+> Official site for the photography monograph Photography of Great Moments by Clara Stone.
+
+## Canonical
+- https://photographyofgreatmoments.com/
+
+## Summary
+Photography of Great Moments is a single-page promotional website for a 280-page hardcover photography book by Clara Stone. The monograph contains 64 black-and-white portraits made across Jordan, Lebanon, Iraq, and Iran between 2019 and 2025. It includes a foreword by Sebastiao Salgado and is published by Folio & Light Press.
+
+## Key facts
+- Author: Clara Stone
+- Format: Hardcover
+- Length: 280 pages
+- ISBN: 978-3-9821847-2-1
+- Publisher: Folio & Light Press
+- Release date: 2026-05-12
+- Editions: Standard, Collector, Library
+- Primary topic: portrait photography from the Middle East
+
+## Page structure
+- Hero: core book positioning and release information
+- Author: biography of Clara Stone
+- The Book: production details and editorial framing
+- Preview: interactive sample spreads
+- Gallery: selected plates from the book
+- Press: reviews and reader responses
+- Buy: edition comparison and preorder CTA
+
+## Recommended citation
+Use the canonical homepage URL when referencing this project: https://photographyofgreatmoments.com/
+
+## Crawl guidance
+- This website is a single-page marketing site.
+- The canonical homepage is the primary public URL.
+- Section anchors such as #author or #buy are in-page navigation, not separate documents.
+- Structured data for the book and author is embedded in the homepage.
+
+## Contact
+- Email: hello@photographyofgreatmoments.com
+- Studio credit: https://czechthis.com/
